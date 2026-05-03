@@ -1,0 +1,4 @@
+TITLE: Card not accepted or transaction declined
+URL: https://www.visa.co.in/support/consumer/declined.html
+
+If your Visa card is declined, possible reasons include: insufficient funds, card not activated, incorrect PIN, card expired, or a security hold by your bank. Contact your issuing bank's customer service for the specific reason. Visa itself does not control individual card declines — your bank makes the approval decision. For international transactions, inform your bank before traveling to avoid security blocks.

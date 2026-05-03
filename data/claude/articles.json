@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Claude subscription plans and pricing",
+    "url": "https://support.claude.com/en/articles/subscription-plans",
+    "content": "Claude offers a Free plan and a Pro plan. The Free plan includes limited access to Claude with usage caps. The Pro plan ($20/month) provides higher usage limits, priority access, and access to more powerful models. Claude for Work (Teams) is available for organizations. Enterprise plans are available for large companies with custom needs. Billing is monthly or annual. You can manage your subscription from Account Settings.",
+    "domain": "claude"
+  },
+  {
+    "title": "Usage limits and rate limits",
+    "url": "https://support.claude.com/en/articles/usage-limits",
+    "content": "Claude enforces usage limits to ensure fair access. Free users have lower message limits. Pro users have significantly higher limits. When you hit your limit, you will see a message indicating when your limit resets (usually every few hours or daily). Usage limits vary by plan and may change over time. Heavy usage during peak periods may result in temporary throttling even on Pro plans.",
+    "domain": "claude"
+  },
+  {
+    "title": "Account management and login issues",
+    "url": "https://support.claude.com/en/articles/account-management",
+    "content": "To log in to Claude, visit claude.ai and sign in with your email or Google/Apple account. If you cannot log in, try resetting your password via the 'Forgot password' link. If you use SSO through your organization, contact your IT administrator. To delete your account, go to Account Settings > Delete Account. Deleting your account permanently removes your data and conversation history.",
+    "domain": "claude"
+  },
+  {
+    "title": "Privacy and data handling",
+    "url": "https://support.claude.com/en/articles/privacy",
+    "content": "Anthropic takes privacy seriously. Conversations with Claude may be used to improve models unless you opt out. You can opt out of training data usage in Account Settings > Privacy. Claude does not share your personal data with third parties for advertising purposes. Data is stored securely and protected according to Anthropic's privacy policy. For data deletion requests, contact privacy@anthropic.com.",
+    "domain": "claude"
+  },
+  {
+    "title": "Billing and payment issues",
+    "url": "https://support.claude.com/en/articles/billing",
+    "content": "Claude Pro is billed monthly at $20/month. You can update your payment method in Account Settings > Billing. If your payment fails, your account will revert to the Free plan. Refunds are generally not issued for partial months, but exceptions may be made. To cancel your subscription, go to Account Settings > Subscription > Cancel. Your Pro access continues until the end of the current billing period after cancellation.",
+    "domain": "claude"
+  },
+  {
+    "title": "API access and developer plans",
+    "url": "https://support.claude.com/en/articles/api-access",
+    "content": "Claude's API is available via Anthropic's developer platform at console.anthropic.com. API usage is billed separately from Claude.ai subscriptions. Rate limits apply per API key. To increase limits, contact Anthropic sales. The API supports claude-3, claude-3-5, and other model versions. API keys can be created and revoked from the Anthropic Console.",
+    "domain": "claude"
+  },
+  {
+    "title": "Claude for Teams and Enterprise",
+    "url": "https://support.claude.com/en/articles/claude-for-teams",
+    "content": "Claude for Teams allows organizations to deploy Claude for their employees. Admins can manage seats, view usage, and configure security settings. Enterprise plans include SSO, audit logs, data residency options, and dedicated support. To set up a Teams account, visit claude.ai/team or contact Anthropic sales. Team admins can add and remove users from the admin dashboard.",
+    "domain": "claude"
+  },
+  {
+    "title": "Content policy and prohibited uses",
+    "url": "https://support.claude.com/en/articles/content-policy",
+    "content": "Claude is designed to be helpful, harmless, and honest. Certain uses are prohibited, including generating CSAM, facilitating violence, or creating malware. Claude may decline requests that violate its usage policies. If you believe Claude incorrectly declined a legitimate request, you can report it via feedback. Repeated policy violations may result in account suspension.",
+    "domain": "claude"
+  },
+  {
+    "title": "Claude mobile app",
+    "url": "https://support.claude.com/en/articles/mobile-app",
+    "content": "Claude is available as a mobile app on iOS and Android. Download it from the App Store or Google Play Store. Log in with the same account you use on claude.ai. The mobile app supports most features available on the web, including Pro plan benefits. If you experience issues with the app, try uninstalling and reinstalling, or contact support.",
+    "domain": "claude"
+  }
+]

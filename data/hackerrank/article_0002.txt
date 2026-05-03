@@ -1,0 +1,4 @@
+TITLE: Invitations and candidate access
+URL: https://support.hackerrank.com/hc/en-us/articles/invitations
+
+Recruiters can invite candidates via email or a public test link. If a candidate did not receive their invitation email, they should check their spam folder. Invitation links are single-use and expire after the test deadline. Recruiters can resend invitations from the candidates list in the dashboard. Bulk invitations can be sent via CSV upload.

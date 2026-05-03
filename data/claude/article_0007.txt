@@ -1,0 +1,4 @@
+TITLE: Content policy and prohibited uses
+URL: https://support.claude.com/en/articles/content-policy
+
+Claude is designed to be helpful, harmless, and honest. Certain uses are prohibited, including generating CSAM, facilitating violence, or creating malware. Claude may decline requests that violate its usage policies. If you believe Claude incorrectly declined a legitimate request, you can report it via feedback. Repeated policy violations may result in account suspension.

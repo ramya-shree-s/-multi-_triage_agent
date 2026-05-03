@@ -1,0 +1,4 @@
+TITLE: How to dispute a Visa transaction
+URL: https://www.visa.co.in/support/consumer/dispute.html
+
+To dispute a Visa card transaction: 1. Contact your card-issuing bank's customer service. 2. Provide details of the transaction (date, merchant, amount). 3. State why you are disputing (unauthorized, wrong amount, goods not received). 4. The bank will investigate and may issue a provisional credit. 5. The dispute process typically takes 5-45 business days. Chargebacks are processed through the Visa network when your bank confirms the dispute.

@@ -1,0 +1,4 @@
+TITLE: Usage limits and rate limits
+URL: https://support.claude.com/en/articles/usage-limits
+
+Claude enforces usage limits to ensure fair access. Free users have lower message limits. Pro users have significantly higher limits. When you hit your limit, you will see a message indicating when your limit resets (usually every few hours or daily). Usage limits vary by plan and may change over time. Heavy usage during peak periods may result in temporary throttling even on Pro plans.

@@ -1,0 +1,4 @@
+TITLE: API access and developer plans
+URL: https://support.claude.com/en/articles/api-access
+
+Claude's API is available via Anthropic's developer platform at console.anthropic.com. API usage is billed separately from Claude.ai subscriptions. Rate limits apply per API key. To increase limits, contact Anthropic sales. The API supports claude-3, claude-3-5, and other model versions. API keys can be created and revoked from the Anthropic Console.

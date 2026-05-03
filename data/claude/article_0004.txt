@@ -1,0 +1,4 @@
+TITLE: Billing and payment issues
+URL: https://support.claude.com/en/articles/billing
+
+Claude Pro is billed monthly at $20/month. You can update your payment method in Account Settings > Billing. If your payment fails, your account will revert to the Free plan. Refunds are generally not issued for partial months, but exceptions may be made. To cancel your subscription, go to Account Settings > Subscription > Cancel. Your Pro access continues until the end of the current billing period after cancellation.

@@ -1,0 +1,4 @@
+TITLE: Candidate test experience and browser requirements
+URL: https://support.hackerrank.com/hc/en-us/articles/candidate-browser
+
+Candidates should use Google Chrome (latest version) for the best test experience. Firefox and Edge are also supported. Safari may have limited functionality. Candidates need a stable internet connection. If the test freezes, refreshing the page will restore progress — answers are auto-saved every 30 seconds. If a candidate cannot access the test link, they should clear browser cache and disable extensions.

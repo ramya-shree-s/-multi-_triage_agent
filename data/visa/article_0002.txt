@@ -1,0 +1,4 @@
+TITLE: Verified by Visa (3D Secure)
+URL: https://www.visa.co.in/support/consumer/verified-by-visa.html
+
+Verified by Visa (also known as 3D Secure or Visa Secure) adds an extra layer of authentication when shopping online. When you make an online purchase, you may be asked to enter a one-time password (OTP) sent to your registered mobile number. This protects against unauthorized use of your card for online transactions. If you did not request an OTP, do not share it with anyone — this could be a fraud attempt.

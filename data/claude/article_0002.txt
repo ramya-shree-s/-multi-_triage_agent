@@ -1,0 +1,4 @@
+TITLE: Account management and login issues
+URL: https://support.claude.com/en/articles/account-management
+
+To log in to Claude, visit claude.ai and sign in with your email or Google/Apple account. If you cannot log in, try resetting your password via the 'Forgot password' link. If you use SSO through your organization, contact your IT administrator. To delete your account, go to Account Settings > Delete Account. Deleting your account permanently removes your data and conversation history.

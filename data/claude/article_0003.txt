@@ -1,0 +1,4 @@
+TITLE: Privacy and data handling
+URL: https://support.claude.com/en/articles/privacy
+
+Anthropic takes privacy seriously. Conversations with Claude may be used to improve models unless you opt out. You can opt out of training data usage in Account Settings > Privacy. Claude does not share your personal data with third parties for advertising purposes. Data is stored securely and protected according to Anthropic's privacy policy. For data deletion requests, contact privacy@anthropic.com.

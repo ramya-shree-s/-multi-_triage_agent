@@ -1,0 +1,4 @@
+TITLE: Test time extensions and retakes
+URL: https://support.hackerrank.com/hc/en-us/articles/time-extensions
+
+Recruiters can grant time extensions to individual candidates from the candidate detail page. Test retakes can be enabled per candidate by clicking 'Allow Retake' in the dashboard. By default, candidates cannot retake a test. Time extension and retake options are only available before the test deadline passes.

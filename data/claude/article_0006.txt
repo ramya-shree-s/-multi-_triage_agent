@@ -1,0 +1,4 @@
+TITLE: Claude for Teams and Enterprise
+URL: https://support.claude.com/en/articles/claude-for-teams
+
+Claude for Teams allows organizations to deploy Claude for their employees. Admins can manage seats, view usage, and configure security settings. Enterprise plans include SSO, audit logs, data residency options, and dedicated support. To set up a Teams account, visit claude.ai/team or contact Anthropic sales. Team admins can add and remove users from the admin dashboard.

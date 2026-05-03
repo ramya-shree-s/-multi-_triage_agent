@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+rank_bm25
+pandas
+nltk
+tqdm
+lxml

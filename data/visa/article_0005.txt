@@ -1,0 +1,4 @@
+TITLE: Visa fraud prevention and security tips
+URL: https://www.visa.co.in/support/consumer/security.html
+
+To prevent Visa card fraud: Never share your card number, CVV, or PIN with anyone. Visa and banks will never ask for your OTP or PIN over phone or email. Sign up for transaction alerts/SMS notifications from your bank. Check your statements regularly for unauthorized charges. Use Visa Secure (Verified by Visa) for online purchases. Report suspicious activity to your bank immediately. If you receive an unsolicited OTP, contact your bank immediately.

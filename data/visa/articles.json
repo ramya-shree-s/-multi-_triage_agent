@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Lost or Stolen Visa Card",
+    "url": "https://www.visa.co.in/support/consumer/lost-stolen-cards.html",
+    "content": "If your Visa card is lost or stolen, contact your card-issuing bank immediately. Your bank's customer service number is printed on your statement and their website. Visa's Zero Liability Policy protects you from unauthorized transactions on your Visa card. You will not be held responsible for fraudulent purchases if you report the card lost or stolen promptly. After reporting, your bank will cancel the card and issue a replacement.",
+    "domain": "visa"
+  },
+  {
+    "title": "Unauthorized transaction and fraud disputes",
+    "url": "https://www.visa.co.in/support/consumer/dispute-resolution.html",
+    "content": "If you see an unauthorized transaction on your Visa card, contact your issuing bank immediately. The bank will initiate a dispute process and may issue a provisional credit while investigating. Visa's Zero Liability Policy means you are not responsible for unauthorized transactions when reported promptly. Keep records of all relevant communications. If the bank does not resolve your dispute within 30 days, escalate to your country's banking regulator.",
+    "domain": "visa"
+  },
+  {
+    "title": "Verified by Visa (3D Secure)",
+    "url": "https://www.visa.co.in/support/consumer/verified-by-visa.html",
+    "content": "Verified by Visa (also known as 3D Secure or Visa Secure) adds an extra layer of authentication when shopping online. When you make an online purchase, you may be asked to enter a one-time password (OTP) sent to your registered mobile number. This protects against unauthorized use of your card for online transactions. If you did not request an OTP, do not share it with anyone — this could be a fraud attempt.",
+    "domain": "visa"
+  },
+  {
+    "title": "Visa Zero Liability Policy",
+    "url": "https://www.visa.co.in/support/consumer/zero-liability.html",
+    "content": "Visa's Zero Liability Policy protects consumers from unauthorized transactions. You will not be held responsible for fraudulent charges on your Visa card. The policy applies to unauthorized purchases, ATM transactions, and online transactions. You must report unauthorized transactions to your bank promptly. The policy does not cover transactions made by someone you gave your card to, or if you were grossly negligent. Contact your issuing bank to file a claim.",
+    "domain": "visa"
+  },
+  {
+    "title": "How to dispute a Visa transaction",
+    "url": "https://www.visa.co.in/support/consumer/dispute.html",
+    "content": "To dispute a Visa card transaction: 1. Contact your card-issuing bank's customer service. 2. Provide details of the transaction (date, merchant, amount). 3. State why you are disputing (unauthorized, wrong amount, goods not received). 4. The bank will investigate and may issue a provisional credit. 5. The dispute process typically takes 5-45 business days. Chargebacks are processed through the Visa network when your bank confirms the dispute.",
+    "domain": "visa"
+  },
+  {
+    "title": "Visa fraud prevention and security tips",
+    "url": "https://www.visa.co.in/support/consumer/security.html",
+    "content": "To prevent Visa card fraud: Never share your card number, CVV, or PIN with anyone. Visa and banks will never ask for your OTP or PIN over phone or email. Sign up for transaction alerts/SMS notifications from your bank. Check your statements regularly for unauthorized charges. Use Visa Secure (Verified by Visa) for online purchases. Report suspicious activity to your bank immediately. If you receive an unsolicited OTP, contact your bank immediately.",
+    "domain": "visa"
+  },
+  {
+    "title": "Card not accepted or transaction declined",
+    "url": "https://www.visa.co.in/support/consumer/declined.html",
+    "content": "If your Visa card is declined, possible reasons include: insufficient funds, card not activated, incorrect PIN, card expired, or a security hold by your bank. Contact your issuing bank's customer service for the specific reason. Visa itself does not control individual card declines — your bank makes the approval decision. For international transactions, inform your bank before traveling to avoid security blocks.",
+    "domain": "visa"
+  },
+  {
+    "title": "Visa card types and benefits",
+    "url": "https://www.visa.co.in/support/consumer/card-benefits.html",
+    "content": "Visa offers several card types: Visa Classic, Visa Gold, Visa Platinum, Visa Signature, and Visa Infinite. Each tier comes with different benefits. Higher-tier cards typically offer travel insurance, purchase protection, and concierge services. Benefits vary by issuing bank and card product. Contact your bank to understand your card's benefits. Visa's global network is accepted at millions of locations in over 200 countries.",
+    "domain": "visa"
+  },
+  {
+    "title": "EMI and installment payment on Visa",
+    "url": "https://www.visa.co.in/support/consumer/emi.html",
+    "content": "Some Visa cards offer EMI (Equated Monthly Installment) options for large purchases. EMI availability depends on your issuing bank and the merchant. Contact your bank to convert a transaction to EMI after purchase. Processing fees and interest rates vary by bank. EMI is not a Visa network feature — it is offered by individual banks.",
+    "domain": "visa"
+  }
+]

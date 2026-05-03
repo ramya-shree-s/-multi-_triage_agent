@@ -1,0 +1,4 @@
+TITLE: Greenhouse ATS integration
+URL: https://support.hackerrank.com/hc/en-us/articles/greenhouse-integration
+
+HackerRank integrates with Greenhouse ATS to streamline the hiring workflow. Recruiters can send HackerRank test invitations directly from a candidate's Greenhouse profile. Test results are pushed back to Greenhouse automatically. To set up the integration, navigate to Integrations > Greenhouse in HackerRank settings and follow the OAuth authorization flow. Ensure your Greenhouse admin has granted the necessary API permissions.

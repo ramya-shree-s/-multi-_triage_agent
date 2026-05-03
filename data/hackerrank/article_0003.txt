@@ -1,0 +1,4 @@
+TITLE: User roles and permissions
+URL: https://support.hackerrank.com/hc/en-us/articles/user-roles
+
+HackerRank supports multiple user roles: Admin, Recruiter, and Viewer. Admins can manage billing, create tests, and manage team members. Recruiters can create and send tests but cannot manage billing. Viewers can see results but cannot create tests or invite candidates. Roles can be assigned from the Team Settings page by an Admin.

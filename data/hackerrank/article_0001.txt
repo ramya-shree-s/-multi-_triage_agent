@@ -1,0 +1,4 @@
+TITLE: Proctoring and remote assessment settings
+URL: https://support.hackerrank.com/hc/en-us/articles/proctoring
+
+HackerRank offers optional proctoring for remote assessments. Recruiters can enable webcam snapshots, tab-switch detection, and copy-paste restrictions. Proctoring data is available in the candidate report. Proctoring settings can be configured in the Test Settings panel before publishing a test. Candidates are informed about proctoring at the start of their test session.

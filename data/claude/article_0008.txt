@@ -1,0 +1,4 @@
+TITLE: Claude mobile app
+URL: https://support.claude.com/en/articles/mobile-app
+
+Claude is available as a mobile app on iOS and Android. Download it from the App Store or Google Play Store. Log in with the same account you use on claude.ai. The mobile app supports most features available on the web, including Pro plan benefits. If you experience issues with the app, try uninstalling and reinstalling, or contact support.

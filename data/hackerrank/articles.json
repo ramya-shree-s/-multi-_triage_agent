@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Test integrity and plagiarism detection",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/plagiarism",
+    "content": "HackerRank uses advanced plagiarism detection algorithms to ensure test integrity. The system compares code submissions across all candidates for similar patterns. If plagiarism is detected, the recruiter is notified. Candidates flagged for plagiarism may be disqualified. Our proctoring tools include tab-switch detection, copy-paste monitoring, and optional webcam proctoring. Candidates should not share their test questions or solutions. Sharing questions violates HackerRank's terms of service and may result in account suspension.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "Proctoring and remote assessment settings",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/proctoring",
+    "content": "HackerRank offers optional proctoring for remote assessments. Recruiters can enable webcam snapshots, tab-switch detection, and copy-paste restrictions. Proctoring data is available in the candidate report. Proctoring settings can be configured in the Test Settings panel before publishing a test. Candidates are informed about proctoring at the start of their test session.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "Invitations and candidate access",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/invitations",
+    "content": "Recruiters can invite candidates via email or a public test link. If a candidate did not receive their invitation email, they should check their spam folder. Invitation links are single-use and expire after the test deadline. Recruiters can resend invitations from the candidates list in the dashboard. Bulk invitations can be sent via CSV upload.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "User roles and permissions",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/user-roles",
+    "content": "HackerRank supports multiple user roles: Admin, Recruiter, and Viewer. Admins can manage billing, create tests, and manage team members. Recruiters can create and send tests but cannot manage billing. Viewers can see results but cannot create tests or invite candidates. Roles can be assigned from the Team Settings page by an Admin.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "Greenhouse ATS integration",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/greenhouse-integration",
+    "content": "HackerRank integrates with Greenhouse ATS to streamline the hiring workflow. Recruiters can send HackerRank test invitations directly from a candidate's Greenhouse profile. Test results are pushed back to Greenhouse automatically. To set up the integration, navigate to Integrations > Greenhouse in HackerRank settings and follow the OAuth authorization flow. Ensure your Greenhouse admin has granted the necessary API permissions.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "Candidate test experience and browser requirements",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/candidate-browser",
+    "content": "Candidates should use Google Chrome (latest version) for the best test experience. Firefox and Edge are also supported. Safari may have limited functionality. Candidates need a stable internet connection. If the test freezes, refreshing the page will restore progress — answers are auto-saved every 30 seconds. If a candidate cannot access the test link, they should clear browser cache and disable extensions.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "Test time extensions and retakes",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/time-extensions",
+    "content": "Recruiters can grant time extensions to individual candidates from the candidate detail page. Test retakes can be enabled per candidate by clicking 'Allow Retake' in the dashboard. By default, candidates cannot retake a test. Time extension and retake options are only available before the test deadline passes.",
+    "domain": "hackerrank"
+  },
+  {
+    "title": "Billing and subscription plans",
+    "url": "https://support.hackerrank.com/hc/en-us/articles/billing",
+    "content": "HackerRank offers annual and monthly subscription plans for businesses. Plan details and pricing are available on the pricing page. Billing is managed by the Account Admin. To upgrade, downgrade, or cancel, contact your HackerRank account manager or reach out to support. Refund requests are handled case-by-case per the terms of service.",
+    "domain": "hackerrank"
+  }
+]

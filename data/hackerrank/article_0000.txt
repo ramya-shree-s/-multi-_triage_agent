@@ -1,0 +1,4 @@
+TITLE: Test integrity and plagiarism detection
+URL: https://support.hackerrank.com/hc/en-us/articles/plagiarism
+
+HackerRank uses advanced plagiarism detection algorithms to ensure test integrity. The system compares code submissions across all candidates for similar patterns. If plagiarism is detected, the recruiter is notified. Candidates flagged for plagiarism may be disqualified. Our proctoring tools include tab-switch detection, copy-paste monitoring, and optional webcam proctoring. Candidates should not share their test questions or solutions. Sharing questions violates HackerRank's terms of service and may result in account suspension.

@@ -1,0 +1,4 @@
+TITLE: Billing and subscription plans
+URL: https://support.hackerrank.com/hc/en-us/articles/billing
+
+HackerRank offers annual and monthly subscription plans for businesses. Plan details and pricing are available on the pricing page. Billing is managed by the Account Admin. To upgrade, downgrade, or cancel, contact your HackerRank account manager or reach out to support. Refund requests are handled case-by-case per the terms of service.

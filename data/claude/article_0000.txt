@@ -1,0 +1,4 @@
+TITLE: Claude subscription plans and pricing
+URL: https://support.claude.com/en/articles/subscription-plans
+
+Claude offers a Free plan and a Pro plan. The Free plan includes limited access to Claude with usage caps. The Pro plan ($20/month) provides higher usage limits, priority access, and access to more powerful models. Claude for Work (Teams) is available for organizations. Enterprise plans are available for large companies with custom needs. Billing is monthly or annual. You can manage your subscription from Account Settings.
